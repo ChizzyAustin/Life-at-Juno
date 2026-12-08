@@ -251,7 +251,7 @@ const PARTS = [
   document.querySelectorAll(".seg[data-part] button").forEach((b) => b.addEventListener("click", () => {
     const k = b.parentElement.dataset.part; state.parts[k] = state.parts[k] === b.dataset.value ? "" : b.dataset.value; paint();
   }));
-  document.querySelectorAll(".chars").forEach((c) => { const t = $(c.dataset.for); const up = () => { c.textContent = t.value.length + " / 140"; }; t.addEventListener("input", up); up(); });
+  document.querySelectorAll(".chars").forEach((c) => { const t = $(c.dataset.for); const up = () => { c.textContent = t.value.length + " / " + t.maxLength; }; t.addEventListener("input", up); up(); });
   paint();
 
   function fail(text) { $("msg").textContent = text; $("msg").hidden = false; $("go").disabled = false; $("go").textContent = "Send my feedback"; }
