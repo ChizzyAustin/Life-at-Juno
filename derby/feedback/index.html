@@ -181,6 +181,10 @@ textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(2
       <textarea id="ideas" maxlength="140"></textarea><span class="chars" data-for="ideas"></span>
     </div>
     <div class="field">
+      <label for="other">Anything else about life at Juno? <span class="opt">(events, your building, the community, anything)</span></label>
+      <textarea id="other" maxlength="280"></textarea><span class="chars" data-for="other"></span>
+    </div>
+    <div class="field">
       <span class="label" id="derbyLabel">Would you play in the next Derby?</span>
       <div class="seg three" role="group" aria-labelledby="derbyLabel" data-group="derby">
         <button type="button" data-value="Yes" aria-pressed="false">Count me in</button>
@@ -194,7 +198,7 @@ textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(2
     </div>
     <p class="msg" id="msg" role="alert" hidden></p>
     <button type="submit" class="go" id="go">Send my feedback</button>
-    <p class="note">Your answers go only to the Juno team and are used to plan better events.</p>
+    <p class="note">Your answers go only to the Juno team and are used to plan better events and a better Juno.</p>
   </form>
 
   <section class="done" id="doneView" hidden>
@@ -262,7 +266,7 @@ const PARTS = [
     const ratings = (state.took ? ["Took part: " + state.took] : []).concat(["Overall " + state.overall + "/5"])
       .concat(PARTS.filter((p) => state.parts[p.key]).map((p) => p.short + " " + state.parts[p.key]))
       .concat(state.derby ? ["Next Derby: " + state.derby] : []).join(" · ");
-    const rows = [["ratings", "Ratings", ratings], ["loved", "Loved most", $("loved").value.trim()], ["improve", "Do better", $("improve").value.trim()], ["ideas", "Next time", $("ideas").value.trim()]].filter((r) => r[2]);
+    const rows = [["ratings", "Ratings", ratings], ["loved", "Loved most", $("loved").value.trim()], ["improve", "Do better", $("improve").value.trim()], ["ideas", "Next time", $("ideas").value.trim()], ["other", "Life at Juno", $("other").value.trim()]].filter((r) => r[2]);
     $("go").disabled = true;
     $("go").textContent = "Sending…";
     Promise.all(rows.map((r) => fetch(FEEDBACK_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
