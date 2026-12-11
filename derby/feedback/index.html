@@ -182,7 +182,7 @@ textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(2
     </div>
     <div class="field">
       <label for="other">Anything else about life at Juno? <span class="opt">(events, your building, the community, anything)</span></label>
-      <textarea id="other" maxlength="280"></textarea><span class="chars" data-for="other"></span>
+      <textarea id="other" maxlength="140"></textarea><span class="chars" data-for="other"></span>
     </div>
     <div class="field">
       <span class="label" id="derbyLabel">Would you play in the next Derby?</span>
@@ -263,9 +263,9 @@ const PARTS = [
     const who = ($("name").value.trim() || "Anonymous") + " · " + state.building;
     const token = "FB-" + Date.now().toString(36).toUpperCase() + Math.random().toString(36).slice(2, 6).toUpperCase();
     try { localStorage.setItem("juno.building", state.building); } catch (e) {}
-    const ratings = (state.took ? ["Took part: " + state.took] : []).concat(["Overall " + state.overall + "/5"])
+    const ratings = (state.took ? [state.took] : []).concat(["Overall " + state.overall + "/5"])
       .concat(PARTS.filter((p) => state.parts[p.key]).map((p) => p.short + " " + state.parts[p.key]))
-      .concat(state.derby ? ["Next Derby: " + state.derby] : []).join(" · ");
+      .concat(state.derby ? ["Next: " + state.derby] : []).join(" · ");
     const rows = [["ratings", "Ratings", ratings], ["loved", "Loved most", $("loved").value.trim()], ["improve", "Do better", $("improve").value.trim()], ["ideas", "Next time", $("ideas").value.trim()], ["other", "Life at Juno", $("other").value.trim()]].filter((r) => r[2]);
     $("go").disabled = true;
     $("go").textContent = "Sending…";
