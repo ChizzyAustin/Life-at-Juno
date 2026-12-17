@@ -129,6 +129,20 @@ section{padding-block:72px}
 .btn.navy{background:var(--navy);color:#fff}
 .btn.ghost{background:rgba(255,255,255,.1);color:#fff}
 
+/* Facilities */
+.care{background:var(--paper)}
+.mini{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:24px}
+.mini div{background:var(--cream);border-radius:16px;padding:14px 12px;min-width:0}
+.mini b{display:block;font-size:40px;line-height:1;font-weight:800;color:var(--navy);letter-spacing:-.03em}
+.mini span{display:block;font-size:13px;line-height:1.35;color:var(--mute);margin-top:6px;font-weight:600}
+.soon{font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-d);margin-top:30px}
+.when{margin-top:12px;display:grid;gap:10px}
+.when div{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:start;background:var(--navy);color:#fff;border-radius:16px;padding:14px 16px}
+.when i{font-style:normal;font-weight:800;color:var(--gold);font-size:14px;line-height:1.4}
+.when p{font-size:15px;line-height:1.45;color:#E4EAF6}
+.hn{margin-top:16px;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--navy)}
+.hn + .names{margin-top:8px}
+
 /* Instagram */
 .ig{background:linear-gradient(135deg,#00285E 0%,#2347C6 100%);color:#fff;text-align:center}
 .ig h2{margin-inline:auto} .ig .lead{color:var(--mist);margin-inline:auto} .ig .btns{justify-content:center}
@@ -206,7 +220,7 @@ section{padding-block:72px}
       <div class="tile"><b>34</b><span>member votes chose those names</span></div>
       <div class="tile"><b>80</b><span>people, give or take, at Derby Day</span></div>
       <div class="tile"><b class="g">53</b><span>medals for the players who represented their houses</span></div>
-      <div class="tile wide"><b class="w">Town halls</b><span>in both houses, including the rent renewal conversation</span></div>
+      <div class="tile wide"><b class="g">4</b><span>town halls across both houses, including the rent renewal conversation</span></div>
       <div class="tile wide"><b class="w y">Solar power</b><span>panels installed for steadier power</span></div>
     </div>
   </div>
@@ -265,7 +279,7 @@ section{padding-block:72px}
     <span class="tag">No. 06 &middot; This December</span>
     <h2>Candles <em>and new keys.</em></h2>
     <div class="cards">
-      <div class="card cake"><span class="kick">Happy birthday</span><h3>Our December celebrants</h3><p>Another year around the sun, and part of it spent here with us.</p><div class="names"><span>Femi</span><span>Zulaikha</span><span>Sandra</span><span>Kofo</span></div></div>
+      <div class="card cake"><span class="kick">Happy birthday</span><h3>Our December celebrants</h3><p>Another year around the sun, and part of it spent here with us.</p><p class="hn">Juno Beacon</p><div class="names"><span>Femi</span><span>Zulaikha</span><span>Sandra</span><span>Kofo</span></div><p class="hn">Juno Atlas</p><div class="names"><span>Oluwakayode</span><span>Enoch</span><span>Chibigo</span><span>Kemi</span></div></div>
       <div class="card"><span class="kick">Welcome home</span><h3>Our newest members</h3><p>New faces, new stories. Say hello when you see them in the lounge.</p><div class="names"><span>Ayomide</span><span>Rachel</span><span>David</span><span>Adeola</span></div></div>
     </div>
   </div>
@@ -286,9 +300,32 @@ section{padding-block:72px}
   </div>
 </section>
 
+<section class="care">
+  <div class="wrap">
+    <span class="tag">No. 08 &middot; Behind the scenes</span>
+    <h2>Keeping home <em>running.</em></h2>
+    <p class="lead">The work you don't always see, so the water runs clean, the power stays on and the air stays cool.</p>
+    <div class="mini">
+      <div><b>3</b><span>fumigations</span></div>
+      <div><b>3</b><span>water tank washes</span></div>
+      <div><b>3</b><span>generator radiator flushes</span></div>
+      <div><b>3</b><span>washing machine services</span></div>
+      <div><b>2</b><span>AC services</span></div>
+      <div><b>2</b><span>fire extinguisher checks</span></div>
+    </div>
+    <h3 class="soon">Coming up</h3>
+    <div class="when">
+      <div><i>December</i><p>AC servicing, water tank washing, generator radiator flushing, bio-digester treatment, back fence clearing, external painting and room inspections. Fans and extractors were cleaned on 14 December.</p></div>
+      <div><i>Every month</i><p>Generator washing on the 1st.</p></div>
+      <div><i>January 2027</i><p>Fire alarm servicing.</p></div>
+      <div><i>February 2027</i><p>Fumigation, fire extinguisher checks and washing machine servicing.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="ig">
   <div class="wrap">
-    <span class="tag" style="color:var(--gold)">No. 08 &middot; More to see</span>
+    <span class="tag" style="color:var(--gold)">No. 09 &middot; More to see</span>
     <h2>November isn't <em style="color:var(--gold)">finished yet.</em></h2>
     <p class="lead">More photos and videos from our events are dropping on Instagram. Follow, like and share, and tag us in your Juno moments.</p>
     <div class="btns"><a class="btn gold" href="https://www.instagram.com/juno.living" target="_blank" rel="noopener">Follow @juno.living</a><a class="btn ghost" href="https://drive.google.com/file/d/16_yOL-caTugUufzHezTBLbfm0TJt19o5/view" target="_blank" rel="noopener">Watch the Derby</a></div>
@@ -297,7 +334,7 @@ section{padding-block:72px}
 
 <section class="live">
   <div class="wrap">
-    <span class="tag">No. 09 &middot; Living well together</span>
+    <span class="tag">No. 10 &middot; Living well together</span>
     <h2>A few house <em>reminders.</em></h2>
     <ol class="rules">
       <li>Juno is a non-smoking home, everywhere and always.</li>
