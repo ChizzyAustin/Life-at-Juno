@@ -25,14 +25,14 @@ a{color:inherit}
 .wrap{max-width:var(--w);margin:0 auto;padding-left:var(--pad);padding-right:max(20px,env(safe-area-inset-right,0px))}
 .kick{font-size:12px;font-weight:800;letter-spacing:.28em;text-transform:uppercase}
 .tag{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-d)}
-.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.tag::before{content:"";width:11px;height:11px;background:currentColor;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
 h2{font-size:clamp(34px,8.5vw,52px);line-height:1.02;font-weight:800;letter-spacing:-.025em;text-wrap:balance;margin:14px 0 16px}
 h2 em{font-style:normal;color:var(--gold-d)}
 .lead{font-size:18px;color:#2A3756;max-width:34em}
 section{padding-block:72px}
 
 /* Cover */
-.cover{background:radial-gradient(900px 520px at 85% 0%,rgba(201,196,144,.22),transparent 60%),radial-gradient(700px 600px at 0% 100%,rgba(35,71,198,.45),transparent 60%),var(--navy);color:#fff;padding-block:calc(28px + env(safe-area-inset-top,0px)) 64px;overflow:hidden}
+.cover{background:radial-gradient(1.5px 1.5px at 3% 9%,#fff 60%,transparent),radial-gradient(1px 1px at 96% 5%,#E6E1B4 60%,transparent),radial-gradient(1.5px 1.5px at 97% 21%,#fff 60%,transparent),radial-gradient(1px 1px at 2% 33%,#E6E1B4 60%,transparent),radial-gradient(1.5px 1.5px at 60% 2%,#fff 60%,transparent),radial-gradient(1px 1px at 98% 92%,#fff 60%,transparent),radial-gradient(1px 1px at 2% 95%,#E6E1B4 60%,transparent),radial-gradient(900px 520px at 85% 0%,rgba(201,196,144,.22),transparent 60%),radial-gradient(700px 600px at 0% 100%,rgba(35,71,198,.45),transparent 60%),var(--navy);color:#fff;padding-block:calc(28px + env(safe-area-inset-top,0px)) 64px;overflow:hidden}
 .bar{display:flex;justify-content:space-between;align-items:center}
 .brand{display:flex;align-items:center;gap:12px}
 .logo{height:30px;width:auto}
@@ -56,9 +56,12 @@ section{padding-block:72px}
 .letter{background:var(--cream)}
 .letter p{font-size:21px;line-height:1.5;font-weight:500;color:#1D2A47;margin-top:14px}
 .letter p:first-of-type{font-weight:800;color:var(--navy)}
+.letter p:nth-of-type(3){border-left:0;background:#FFF;border-radius:18px;padding:18px 20px;font-size:19px;color:var(--navy)}
 
 /* Numbers */
-.nums{background:var(--deep);color:#fff}
+.nums{background:radial-gradient(1.5px 1.5px at 3% 5%,#fff 60%,transparent),radial-gradient(1px 1px at 80% 3%,#E6E1B4 60%,transparent),radial-gradient(1.5px 1.5px at 97% 14%,#fff 60%,transparent),var(--deep);color:#fff;position:relative;overflow:hidden}
+.nums::after{content:"2026";position:absolute;right:-12px;bottom:-40px;font-size:200px;font-weight:800;letter-spacing:-.05em;color:rgba(255,255,255,.04);line-height:1;pointer-events:none}
+.tile.hi{background:var(--gold)} .tile.hi b{color:var(--navy)} .tile.hi span{color:#2A3756}
 .nums .tag{color:var(--gold)}
 .nums h2 em{color:var(--gold)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
@@ -103,6 +106,18 @@ section{padding-block:72px}
 .strip figcaption{font-size:14px;line-height:1.4;color:var(--mute);margin-top:8px;font-weight:600}
 .strip figure.w{grid-column:1/3} .strip figure.w img{aspect-ratio:16/10}
 
+/* Photo garland */
+.between{background:var(--cream)}
+.garland{display:block;width:100%;height:56px;color:var(--navy);margin-top:18px}
+.pols{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;margin-top:-6px}
+.pol{background:#fff;padding:8px 8px 12px;border-radius:6px;box-shadow:0 10px 24px rgba(11,27,58,.12);position:relative;min-width:0}
+.pol::before{content:"";position:absolute;top:-9px;left:50%;width:14px;height:20px;margin-left:-7px;border-radius:3px;background:linear-gradient(#D9D3A0,#B9B37A)}
+.pol:nth-child(odd){transform:rotate(-2deg)} .pol:nth-child(even){transform:rotate(1.6deg);margin-top:16px}
+.pol img{width:100%;aspect-ratio:9/10;object-fit:cover;border-radius:3px}
+.pol figcaption{font-style:italic;font-weight:600;font-size:14px;line-height:1.3;color:#3A4866;margin-top:8px;text-align:center}
+.pol.wide{grid-column:1/3;transform:rotate(-1deg);margin-top:4px} .pol.wide img{aspect-ratio:16/10}
+@media (min-width:700px){.pols{grid-template-columns:repeat(3,1fr)} .pol.wide{grid-column:2/4}}
+
 /* December */
 .dec{background:var(--cream)}
 .cards{display:grid;gap:12px;margin-top:26px}
@@ -143,6 +158,14 @@ section{padding-block:72px}
 .hn{margin-top:16px;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--navy)}
 .hn + .names{margin-top:8px}
 
+.trio{display:grid;gap:10px;margin-top:24px}
+.trio div{background:rgba(255,255,255,.07);border-radius:18px;padding:18px 20px}
+.trio b{font-size:13px;font-weight:800;letter-spacing:.2em;color:var(--gold)}
+.trio h4{font-size:22px;font-weight:800;margin-top:4px}
+.trio p{font-size:15px;color:var(--mist);margin-top:2px}
+@media (min-width:700px){.trio{grid-template-columns:repeat(3,1fr)}}
+.jan{background:radial-gradient(1.5px 1.5px at 3% 4%,#fff 60%,transparent),radial-gradient(1px 1px at 70% 2%,#E6E1B4 60%,transparent),radial-gradient(1.5px 1.5px at 97% 12%,#fff 60%,transparent),var(--deep)}
+
 /* Instagram */
 .ig{background:linear-gradient(135deg,#00285E 0%,#2347C6 100%);color:#fff;text-align:center}
 .ig h2{margin-inline:auto} .ig .lead{color:var(--mist);margin-inline:auto} .ig .btns{justify-content:center}
@@ -161,12 +184,14 @@ section{padding-block:72px}
 .fire p{font-size:14px;color:#6B4A3A;margin-top:12px}
 .help{margin-top:22px;display:grid;gap:10px}
 .help div{background:var(--cream);border-radius:18px;padding:16px 18px}
+.help p strong{color:var(--navy);font-size:14px}
+.help .hb{background:#FFF4CC} .help .ha{background:#E8EEFF}
 .help h4{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d)}
 .help p{font-size:16px;margin-top:6px;color:#22304E}
 .todo{background:#FFE9A8;border-radius:6px;padding:0 6px;font-weight:700}
 
 /* Sign-off */
-.end{background:var(--navy);color:#fff;text-align:center;padding-block:80px calc(56px + env(safe-area-inset-bottom,0px))}
+.end{background:radial-gradient(1.5px 1.5px at 4% 30%,#fff 60%,transparent),radial-gradient(1px 1px at 95% 40%,#E6E1B4 60%,transparent),radial-gradient(1.5px 1.5px at 96% 72%,#fff 60%,transparent),radial-gradient(1px 1px at 3% 84%,#E6E1B4 60%,transparent),var(--navy);color:#fff;text-align:center;padding-block:80px calc(56px + env(safe-area-inset-bottom,0px))}
 .end h2{font-size:clamp(40px,11vw,72px)} .end h2 em{color:var(--gold)}
 .end p{color:var(--mist);font-size:18px;margin-top:6px}
 .end .sign{margin-top:26px;font-weight:700;color:#fff}
@@ -185,7 +210,7 @@ section{padding-block:72px}
 
 <header class="cover">
   <div class="wrap">
-    <div class="bar"><div class="brand"><svg class="logo" viewBox="0 0 987 347" role="img" aria-label="Juno" xmlns="http://www.w3.org/2000/svg"><path d="M439.12 94.5703C455.619 94.5704 468.994 107.945 468.994 124.444V234.539H468.993C468.971 250.783 465.428 266.829 458.604 281.566C451.76 296.35 441.781 309.462 429.362 319.99C416.944 330.519 402.384 338.21 386.695 342.53C371.007 346.851 354.566 347.695 338.519 345.006C322.471 342.316 307.201 336.157 293.771 326.957C280.342 317.757 269.076 305.736 260.757 291.732C252.438 277.729 247.266 262.077 245.601 245.868C245.209 242.06 244.877 238.274 245.021 234.539H244.983V124.444C244.983 107.945 258.358 94.5705 274.857 94.5703C291.357 94.5703 304.732 107.945 304.732 124.444V234.539H304.248C304.648 236.266 304.933 238.012 305.11 239.736C305.886 247.287 308.295 254.577 312.17 261.101C316.045 267.624 321.293 273.223 327.549 277.509C333.804 281.794 340.917 284.663 348.393 285.916C355.868 287.169 363.526 286.775 370.834 284.763C378.142 282.75 384.924 279.167 390.709 274.263C396.494 269.358 401.142 263.25 404.33 256.364C407.518 249.478 409.17 241.979 409.17 234.389H409.246V124.444C409.246 107.945 422.621 94.5703 439.12 94.5703Z" fill="#EFF3FA"/><path d="M194.011 94.5703C210.537 94.5703 223.935 107.968 223.936 124.494L223.935 234.539C223.913 250.783 220.363 266.829 213.528 281.566C206.673 296.35 196.677 309.462 184.237 319.99C171.798 330.518 157.214 338.21 141.499 342.53C125.784 346.851 109.316 347.695 93.2412 345.006C77.1665 342.316 61.8708 336.157 48.4189 326.957C34.9672 317.757 23.6817 305.736 15.3486 291.732C7.14589 277.947 0.802155 261.158 0.0322266 244.934L0 244.161V243.266C0 226.739 13.398 213.341 29.9248 213.341C45.0502 213.341 57.5519 224.563 59.5635 239.136C59.6408 239.318 59.7124 239.517 59.7764 239.736C60.5534 247.287 62.967 254.577 66.8486 261.101C70.7303 267.624 75.9869 273.223 82.2529 277.509C88.519 281.794 95.644 284.663 103.132 285.916C110.62 287.169 118.291 286.775 125.611 284.763C132.931 282.75 139.725 279.167 145.52 274.263C151.314 269.358 155.97 263.25 159.163 256.364C162.356 249.478 164.011 241.979 164.011 234.389H164.087V124.494C164.087 107.968 177.484 94.5705 194.011 94.5703Z" fill="#EFF3FA"/><rect x="157.108" width="71.8758" height="71.8758" rx="35.9379" fill="#C9C490"/><path d="M572.341 98.584C588.029 94.2637 604.47 93.4189 620.518 96.1084C636.565 98.7979 651.835 104.957 665.265 114.157C678.694 123.357 689.96 135.378 698.279 149.382C706.598 163.386 711.77 179.038 713.436 195.247C713.827 199.055 714.159 202.84 714.016 206.575H714.053V316.671C714.052 333.17 700.678 346.545 684.179 346.545C667.68 346.545 654.305 333.169 654.305 316.67V206.575H654.788C654.389 204.848 654.103 203.104 653.926 201.379C653.15 193.828 650.741 186.538 646.866 180.015C642.991 173.491 637.743 167.892 631.487 163.606C625.232 159.321 618.119 156.452 610.644 155.199C603.168 153.946 595.51 154.339 588.202 156.352C580.894 158.364 574.112 161.947 568.327 166.852C562.542 171.756 557.894 177.864 554.706 184.75C551.518 191.636 549.866 199.135 549.866 206.726H549.791V316.671C549.791 333.17 536.415 346.545 519.916 346.545C503.417 346.545 490.042 333.169 490.042 316.67V206.575H490.043C490.065 190.332 493.609 174.286 500.432 159.549C507.276 144.766 517.255 131.653 529.674 121.125C542.092 110.597 556.652 102.904 572.341 98.584Z" fill="#EFF3FA"/><path d="M987 220.558C987 290.138 930.593 346.545 861.013 346.545C791.432 346.545 735.025 290.138 735.025 220.558C735.025 150.977 791.432 94.5703 861.013 94.5703C930.593 94.5703 987 150.977 987 220.558ZM793.355 220.558C793.355 257.924 823.647 288.215 861.013 288.215C898.379 288.215 928.67 257.924 928.67 220.558C928.67 183.191 898.379 152.9 861.013 152.9C823.647 152.9 793.355 183.191 793.355 220.558Z" fill="#EFF3FA"/></svg><span>PULSE</span></div><div class="kick">Year-end edition</div></div>
+    <div class="bar"><div class="brand"><svg class="logo" viewBox="0 0 987 347" role="img" aria-label="Juno" xmlns="http://www.w3.org/2000/svg"><path d="M439.12 94.5703C455.619 94.5704 468.994 107.945 468.994 124.444V234.539H468.993C468.971 250.783 465.428 266.829 458.604 281.566C451.76 296.35 441.781 309.462 429.362 319.99C416.944 330.519 402.384 338.21 386.695 342.53C371.007 346.851 354.566 347.695 338.519 345.006C322.471 342.316 307.201 336.157 293.771 326.957C280.342 317.757 269.076 305.736 260.757 291.732C252.438 277.729 247.266 262.077 245.601 245.868C245.209 242.06 244.877 238.274 245.021 234.539H244.983V124.444C244.983 107.945 258.358 94.5705 274.857 94.5703C291.357 94.5703 304.732 107.945 304.732 124.444V234.539H304.248C304.648 236.266 304.933 238.012 305.11 239.736C305.886 247.287 308.295 254.577 312.17 261.101C316.045 267.624 321.293 273.223 327.549 277.509C333.804 281.794 340.917 284.663 348.393 285.916C355.868 287.169 363.526 286.775 370.834 284.763C378.142 282.75 384.924 279.167 390.709 274.263C396.494 269.358 401.142 263.25 404.33 256.364C407.518 249.478 409.17 241.979 409.17 234.389H409.246V124.444C409.246 107.945 422.621 94.5703 439.12 94.5703Z" fill="#EFF3FA"/><path d="M194.011 94.5703C210.537 94.5703 223.935 107.968 223.936 124.494L223.935 234.539C223.913 250.783 220.363 266.829 213.528 281.566C206.673 296.35 196.677 309.462 184.237 319.99C171.798 330.518 157.214 338.21 141.499 342.53C125.784 346.851 109.316 347.695 93.2412 345.006C77.1665 342.316 61.8708 336.157 48.4189 326.957C34.9672 317.757 23.6817 305.736 15.3486 291.732C7.14589 277.947 0.802155 261.158 0.0322266 244.934L0 244.161V243.266C0 226.739 13.398 213.341 29.9248 213.341C45.0502 213.341 57.5519 224.563 59.5635 239.136C59.6408 239.318 59.7124 239.517 59.7764 239.736C60.5534 247.287 62.967 254.577 66.8486 261.101C70.7303 267.624 75.9869 273.223 82.2529 277.509C88.519 281.794 95.644 284.663 103.132 285.916C110.62 287.169 118.291 286.775 125.611 284.763C132.931 282.75 139.725 279.167 145.52 274.263C151.314 269.358 155.97 263.25 159.163 256.364C162.356 249.478 164.011 241.979 164.011 234.389H164.087V124.494C164.087 107.968 177.484 94.5705 194.011 94.5703Z" fill="#EFF3FA"/><rect x="157.108" width="71.8758" height="71.8758" rx="35.9379" fill="#C9C490"/><path d="M572.341 98.584C588.029 94.2637 604.47 93.4189 620.518 96.1084C636.565 98.7979 651.835 104.957 665.265 114.157C678.694 123.357 689.96 135.378 698.279 149.382C706.598 163.386 711.77 179.038 713.436 195.247C713.827 199.055 714.159 202.84 714.016 206.575H714.053V316.671C714.052 333.17 700.678 346.545 684.179 346.545C667.68 346.545 654.305 333.169 654.305 316.67V206.575H654.788C654.389 204.848 654.103 203.104 653.926 201.379C653.15 193.828 650.741 186.538 646.866 180.015C642.991 173.491 637.743 167.892 631.487 163.606C625.232 159.321 618.119 156.452 610.644 155.199C603.168 153.946 595.51 154.339 588.202 156.352C580.894 158.364 574.112 161.947 568.327 166.852C562.542 171.756 557.894 177.864 554.706 184.75C551.518 191.636 549.866 199.135 549.866 206.726H549.791V316.671C549.791 333.17 536.415 346.545 519.916 346.545C503.417 346.545 490.042 333.169 490.042 316.67V206.575H490.043C490.065 190.332 493.609 174.286 500.432 159.549C507.276 144.766 517.255 131.653 529.674 121.125C542.092 110.597 556.652 102.904 572.341 98.584Z" fill="#EFF3FA"/><path d="M987 220.558C987 290.138 930.593 346.545 861.013 346.545C791.432 346.545 735.025 290.138 735.025 220.558C735.025 150.977 791.432 94.5703 861.013 94.5703C930.593 94.5703 987 150.977 987 220.558ZM793.355 220.558C793.355 257.924 823.647 288.215 861.013 288.215C898.379 288.215 928.67 257.924 928.67 220.558C928.67 183.191 898.379 152.9 861.013 152.9C823.647 152.9 793.355 183.191 793.355 220.558Z" fill="#EFF3FA"/></svg><span>PULSE</span></div><div class="kick">Holiday edition</div></div>
     <h1>2026,<br><em>unwrapped.</em></h1>
     <p class="sub">Two houses. One year. One Juno. Here is the year, mostly in pictures.</p>
     <div class="gift" aria-label="Moments from 2026 at Juno">
@@ -205,7 +230,9 @@ section{padding-block:72px}
   <div class="wrap">
     <span class="tag">A note before we begin</span>
     <p>Dear Juno family,</p>
-    <p>This year we turned five. We gave our homes new names, filled the lounges and the rooftop, and met a lot of new neighbours along the way. Thank you for every RSVP, every vote, every cheer and every slice of cake.</p>
+    <p>This year we turned five. We gave our homes new names, filled the lounges and the rooftop, and met a lot of new neighbours along the way.</p>
+    <p>It was also a year that asked more of you. Rent went up after this year's review, and so many of you stayed, still believing in what Juno is becoming. We don't take that lightly.</p>
+    <p>Thank you for every RSVP, every vote, every cheer and every slice of cake.</p>
   </div>
 </section>
 
@@ -215,7 +242,7 @@ section{padding-block:72px}
     <h2>2026 <em>in numbers.</em></h2>
     <div class="grid">
       <div class="tile"><b class="g">5</b><span>years of Juno, celebrated on one rooftop</span></div>
-      <div class="tile"><b>92</b><span>members and guests said yes to Juno at Five</span></div>
+      <div class="tile hi"><b>92</b><span>members and guests said yes to Juno at Five</span></div>
       <div class="tile"><b class="y">2</b><span>new house names, Juno Beacon and Juno Atlas</span></div>
       <div class="tile"><b>34</b><span>member votes chose those names</span></div>
       <div class="tile"><b>80</b><span>people, give or take, at Derby Day</span></div>
@@ -232,8 +259,10 @@ section{padding-block:72px}
     <h2>Juno <em>at Five.</em></h2>
     <p class="lead">On 6 November, both houses met on one rooftop: the Juno Awards, the Ultimate Raffle, music, dinner and a night we're still talking about.</p>
     <div class="photos">
-      <img src="img/five-team.jpg" alt="A member of the Juno team at Juno at Five" loading="lazy">
-      <img src="img/five-portrait-2.jpg" alt="A guest at Juno at Five" loading="lazy">
+      <img src="img/five-speaker.jpg" alt="A member speaking on stage at Juno at Five" loading="lazy">
+      <img src="img/five-peace.jpg" alt="A member smiling at Juno at Five" loading="lazy">
+      <img src="img/five-phone.jpg" alt="A member at Juno at Five" loading="lazy">
+      <img src="img/five-mic.jpg" alt="A member with the microphone at Juno at Five" loading="lazy">
     </div>
   </div>
 </section>
@@ -267,9 +296,14 @@ section{padding-block:72px}
     <span class="tag">No. 05 &middot; The in-between</span>
     <h2>The moments <em>in between.</em></h2>
     <p class="lead">Not every good night needs a stage.</p>
-    <div class="strip">
-      <figure><img src="img/townhall.jpg" alt="Members at a town hall" loading="lazy"><figcaption>Town halls, where your questions shaped the year</figcaption></figure>
-      <figure><img src="img/birthdays.jpg" alt="Members celebrating birthdays with cake" loading="lazy"><figcaption>Birthdays, every single month</figcaption></figure>
+    <div class="hang"><svg class="garland" viewBox="0 0 680 70" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 8 Q170 64 340 30 T690 12" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5"/><circle cx="40" cy="29" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="40" cy="29" r="4.5" fill="#FFF1C2"/><circle cx="90" cy="40" r="9" fill="#C9C490" opacity=".28"/><circle cx="90" cy="40" r="4.5" fill="#C9C490"/><circle cx="140" cy="46" r="9" fill="#FFB347" opacity=".28"/><circle cx="140" cy="46" r="4.5" fill="#FFB347"/><circle cx="190" cy="50" r="9" fill="#F6C445" opacity=".28"/><circle cx="190" cy="50" r="4.5" fill="#F6C445"/><circle cx="240" cy="49" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="240" cy="49" r="4.5" fill="#FFF1C2"/><circle cx="290" cy="45" r="9" fill="#C9C490" opacity=".28"/><circle cx="290" cy="45" r="4.5" fill="#C9C490"/><circle cx="340" cy="37" r="9" fill="#FFB347" opacity=".28"/><circle cx="340" cy="37" r="4.5" fill="#FFB347"/><circle cx="390" cy="28" r="9" fill="#F6C445" opacity=".28"/><circle cx="390" cy="28" r="4.5" fill="#F6C445"/><circle cx="440" cy="22" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="440" cy="22" r="4.5" fill="#FFF1C2"/><circle cx="490" cy="17" r="9" fill="#C9C490" opacity=".28"/><circle cx="490" cy="17" r="4.5" fill="#C9C490"/><circle cx="540" cy="14" r="9" fill="#FFB347" opacity=".28"/><circle cx="540" cy="14" r="4.5" fill="#FFB347"/><circle cx="590" cy="14" r="9" fill="#F6C445" opacity=".28"/><circle cx="590" cy="14" r="4.5" fill="#F6C445"/><circle cx="640" cy="15" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="640" cy="15" r="4.5" fill="#FFF1C2"/></svg>
+      <div class="pols">
+        <figure class="pol"><img src="img/connect-rooftop.jpg" alt="Juno Connect on the rooftop" loading="lazy"><figcaption>Juno Connect on the rooftop</figcaption></figure>
+        <figure class="pol"><img src="img/workout.jpg" alt="A workout with a trainer" loading="lazy"><figcaption>Workouts that left us sore</figcaption></figure>
+        <figure class="pol"><img src="img/atlas-game-night.jpg" alt="Game night at Juno Atlas" loading="lazy"><figcaption>Game nights at Juno Atlas</figcaption></figure>
+        <figure class="pol"><img src="img/townhall.jpg" alt="Members at a town hall" loading="lazy"><figcaption>Four town halls, your voice in the room</figcaption></figure>
+        <figure class="pol wide"><img src="img/birthdays.jpg" alt="Members celebrating birthdays with cake" loading="lazy"><figcaption>Birthdays, every single month</figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
@@ -288,8 +322,14 @@ section{padding-block:72px}
 <section class="jan">
   <div class="wrap">
     <span class="tag">No. 07 &middot; Up next</span>
-    <h2>January <em>at Juno.</em></h2>
-    <p class="lead">Fewer events, better ones. Every month: Pilates, Juno Connect and a run club or kickboxing session.</p>
+    <h2>2027, <em>every month.</em></h2>
+    <p class="lead">Fewer events, better ones. From January, every month brings three things.</p>
+    <div class="trio">
+      <div><b>01</b><h4>One Juno Connect</h4><p>A real conversation with someone worth listening to.</p></div>
+      <div><b>02</b><h4>One workout</h4><p>Pilates, a run club or kickboxing. Bring your trainers.</p></div>
+      <div><b>03</b><h4>One celebration</h4><p>Birthdays, new members and every good reason to gather.</p></div>
+    </div>
+    <h3 class="soon" style="color:var(--gold)">First up in January</h3>
     <div style="margin-top:20px">
       <div class="ev"><div class="dt"><i>FRI</i><b>1</b></div><div><h4>New Year's Day brunch</h4><p>Juno Beacon, for members in town</p></div></div>
       <div class="ev"><div class="dt"><i>SAT</i><b>2</b></div><div><h4>New Year reset run</h4><p>An easy group run from Juno Beacon</p></div></div>
@@ -353,17 +393,20 @@ section{padding-block:72px}
       <div class="steps"><span>Stop</span><span>Exit</span><span>Help</span><span>Assemble</span><span>Stay</span></div>
       <p>Leave by the nearest safe exit and never stop for belongings. Assembly point: the car park. Emergency contact: 09123222437.</p>
     </div>
+    <h3 class="soon">Who to call</h3>
     <div class="help">
-      <div><h4>General support</h4><p>Juno Beacon WhatsApp: <span class="todo">[number]</span><br>Juno Atlas WhatsApp: <span class="todo">[number]</span><br>hello@juno.africa</p></div>
-      <div><h4>Urgent facility issues</h4><p><span class="todo">[Name]</span>: <span class="todo">[number]</span><br><span class="todo">[Name]</span>: <span class="todo">[number]</span></p></div>
-      <div><h4>Guests and deliveries</h4><p>Call your building's security team: <span class="todo">[number]</span></p></div>
+      <div class="hb"><h4>Juno Beacon</h4><p><strong>Urgent facility issues</strong><br>Charity: 08050301487<br>Iyanuoye Sunday: 08129253612</p><p><strong>Guests and deliveries</strong><br>Security: <span class="todo">[number]</span></p></div>
+      <div class="ha"><h4>Juno Atlas</h4><p><strong>Urgent facility issues</strong><br>Saheed: 09136814489<br>Musa: 08169671703</p><p><strong>Guests and deliveries</strong><br>Security: <span class="todo">[number]</span></p></div>
+      <div><h4>Everything else</h4><p>WhatsApp: 07018760124<br>Email: hello@juno.africa</p></div>
     </div>
   </div>
 </section>
 
 <footer class="end">
   <div class="wrap">
+    <svg class="garland" style="color:#fff;margin:-30px 0 30px" viewBox="0 0 680 70" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 8 Q170 64 340 30 T690 12" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5"/><circle cx="40" cy="29" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="40" cy="29" r="4.5" fill="#FFF1C2"/><circle cx="90" cy="40" r="9" fill="#C9C490" opacity=".28"/><circle cx="90" cy="40" r="4.5" fill="#C9C490"/><circle cx="140" cy="46" r="9" fill="#FFB347" opacity=".28"/><circle cx="140" cy="46" r="4.5" fill="#FFB347"/><circle cx="190" cy="50" r="9" fill="#F6C445" opacity=".28"/><circle cx="190" cy="50" r="4.5" fill="#F6C445"/><circle cx="240" cy="49" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="240" cy="49" r="4.5" fill="#FFF1C2"/><circle cx="290" cy="45" r="9" fill="#C9C490" opacity=".28"/><circle cx="290" cy="45" r="4.5" fill="#C9C490"/><circle cx="340" cy="37" r="9" fill="#FFB347" opacity=".28"/><circle cx="340" cy="37" r="4.5" fill="#FFB347"/><circle cx="390" cy="28" r="9" fill="#F6C445" opacity=".28"/><circle cx="390" cy="28" r="4.5" fill="#F6C445"/><circle cx="440" cy="22" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="440" cy="22" r="4.5" fill="#FFF1C2"/><circle cx="490" cy="17" r="9" fill="#C9C490" opacity=".28"/><circle cx="490" cy="17" r="4.5" fill="#C9C490"/><circle cx="540" cy="14" r="9" fill="#FFB347" opacity=".28"/><circle cx="540" cy="14" r="4.5" fill="#FFB347"/><circle cx="590" cy="14" r="9" fill="#F6C445" opacity=".28"/><circle cx="590" cy="14" r="4.5" fill="#F6C445"/><circle cx="640" cy="15" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="640" cy="15" r="4.5" fill="#FFF1C2"/></svg>
     <h2>See you <em>in 2027.</em></h2>
+    <p>Merry Christmas, happy holidays and a bright new year from all of us at Juno.</p>
     <p>Thank you for making Juno a home worth celebrating.</p>
     <p class="sign">Warm regards,<br>The Juno Team</p>
     <svg class="logo" viewBox="0 0 987 347" role="img" aria-label="Juno" xmlns="http://www.w3.org/2000/svg"><path d="M439.12 94.5703C455.619 94.5704 468.994 107.945 468.994 124.444V234.539H468.993C468.971 250.783 465.428 266.829 458.604 281.566C451.76 296.35 441.781 309.462 429.362 319.99C416.944 330.519 402.384 338.21 386.695 342.53C371.007 346.851 354.566 347.695 338.519 345.006C322.471 342.316 307.201 336.157 293.771 326.957C280.342 317.757 269.076 305.736 260.757 291.732C252.438 277.729 247.266 262.077 245.601 245.868C245.209 242.06 244.877 238.274 245.021 234.539H244.983V124.444C244.983 107.945 258.358 94.5705 274.857 94.5703C291.357 94.5703 304.732 107.945 304.732 124.444V234.539H304.248C304.648 236.266 304.933 238.012 305.11 239.736C305.886 247.287 308.295 254.577 312.17 261.101C316.045 267.624 321.293 273.223 327.549 277.509C333.804 281.794 340.917 284.663 348.393 285.916C355.868 287.169 363.526 286.775 370.834 284.763C378.142 282.75 384.924 279.167 390.709 274.263C396.494 269.358 401.142 263.25 404.33 256.364C407.518 249.478 409.17 241.979 409.17 234.389H409.246V124.444C409.246 107.945 422.621 94.5703 439.12 94.5703Z" fill="#EFF3FA"/><path d="M194.011 94.5703C210.537 94.5703 223.935 107.968 223.936 124.494L223.935 234.539C223.913 250.783 220.363 266.829 213.528 281.566C206.673 296.35 196.677 309.462 184.237 319.99C171.798 330.518 157.214 338.21 141.499 342.53C125.784 346.851 109.316 347.695 93.2412 345.006C77.1665 342.316 61.8708 336.157 48.4189 326.957C34.9672 317.757 23.6817 305.736 15.3486 291.732C7.14589 277.947 0.802155 261.158 0.0322266 244.934L0 244.161V243.266C0 226.739 13.398 213.341 29.9248 213.341C45.0502 213.341 57.5519 224.563 59.5635 239.136C59.6408 239.318 59.7124 239.517 59.7764 239.736C60.5534 247.287 62.967 254.577 66.8486 261.101C70.7303 267.624 75.9869 273.223 82.2529 277.509C88.519 281.794 95.644 284.663 103.132 285.916C110.62 287.169 118.291 286.775 125.611 284.763C132.931 282.75 139.725 279.167 145.52 274.263C151.314 269.358 155.97 263.25 159.163 256.364C162.356 249.478 164.011 241.979 164.011 234.389H164.087V124.494C164.087 107.968 177.484 94.5705 194.011 94.5703Z" fill="#EFF3FA"/><rect x="157.108" width="71.8758" height="71.8758" rx="35.9379" fill="#C9C490"/><path d="M572.341 98.584C588.029 94.2637 604.47 93.4189 620.518 96.1084C636.565 98.7979 651.835 104.957 665.265 114.157C678.694 123.357 689.96 135.378 698.279 149.382C706.598 163.386 711.77 179.038 713.436 195.247C713.827 199.055 714.159 202.84 714.016 206.575H714.053V316.671C714.052 333.17 700.678 346.545 684.179 346.545C667.68 346.545 654.305 333.169 654.305 316.67V206.575H654.788C654.389 204.848 654.103 203.104 653.926 201.379C653.15 193.828 650.741 186.538 646.866 180.015C642.991 173.491 637.743 167.892 631.487 163.606C625.232 159.321 618.119 156.452 610.644 155.199C603.168 153.946 595.51 154.339 588.202 156.352C580.894 158.364 574.112 161.947 568.327 166.852C562.542 171.756 557.894 177.864 554.706 184.75C551.518 191.636 549.866 199.135 549.866 206.726H549.791V316.671C549.791 333.17 536.415 346.545 519.916 346.545C503.417 346.545 490.042 333.169 490.042 316.67V206.575H490.043C490.065 190.332 493.609 174.286 500.432 159.549C507.276 144.766 517.255 131.653 529.674 121.125C542.092 110.597 556.652 102.904 572.341 98.584Z" fill="#EFF3FA"/><path d="M987 220.558C987 290.138 930.593 346.545 861.013 346.545C791.432 346.545 735.025 290.138 735.025 220.558C735.025 150.977 791.432 94.5703 861.013 94.5703C930.593 94.5703 987 150.977 987 220.558ZM793.355 220.558C793.355 257.924 823.647 288.215 861.013 288.215C898.379 288.215 928.67 257.924 928.67 220.558C928.67 183.191 898.379 152.9 861.013 152.9C823.647 152.9 793.355 183.191 793.355 220.558Z" fill="#EFF3FA"/></svg>
