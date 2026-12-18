@@ -50,6 +50,11 @@ section{padding-block:72px}
 .gift::after{top:58%;left:-14px;right:-14px;height:14px;background:linear-gradient(180deg,#B9B37A,#E6E1B4 50%,#B9B37A)}
 .bow{position:absolute;left:57%;top:58%;width:104px;height:70px;transform:translate(-45px,-28px);z-index:3;filter:drop-shadow(0 8px 14px rgba(0,0,0,.3))}
 @media (min-width:640px){.gift{grid-template-rows:230px 230px 200px}}
+.cover{position:relative}
+.poin{position:absolute;left:57%;top:58%;transform:translate(-50%,-50%);z-index:3;filter:drop-shadow(0 10px 18px rgba(0,0,0,.35))}
+.poin-c{position:absolute;right:-70px;bottom:-60px;opacity:.95;filter:drop-shadow(0 10px 20px rgba(0,0,0,.3))}
+.cover .wrap{position:relative;z-index:1}
+.gift .bow{display:none}
 .scroll{margin-top:34px;font-size:14px;font-weight:700;color:var(--gold)}
 
 /* Letter */
@@ -57,6 +62,15 @@ section{padding-block:72px}
 .letter p{font-size:21px;line-height:1.5;font-weight:500;color:#1D2A47;margin-top:14px}
 .letter p:first-of-type{font-weight:800;color:var(--navy)}
 .letter p:nth-of-type(3){border-left:0;background:#FFF;border-radius:18px;padding:18px 20px;font-size:19px;color:var(--navy)}
+
+.amb{margin-top:28px;background:var(--navy);color:#fff;border-radius:24px;overflow:hidden;display:grid}
+.amb img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.amb .t{padding:22px 22px 26px}
+.amb .kick{color:var(--gold)}
+.amb p.cred{font-size:11px!important;letter-spacing:.14em;text-transform:uppercase;color:#7F93BD!important;margin-top:14px!important}
+.amb h3{font-size:28px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:8px 0 10px}
+.amb p{font-size:16px!important;line-height:1.55!important;color:var(--mist)!important;font-weight:500!important;margin:0!important;background:none!important;padding:0!important}
+@media (min-width:700px){.amb:has(img){grid-template-columns:1fr 1.1fr;align-items:center} .amb img{height:100%}}
 
 /* Numbers */
 .nums{background:radial-gradient(1.5px 1.5px at 3% 5%,#fff 60%,transparent),radial-gradient(1px 1px at 80% 3%,#E6E1B4 60%,transparent),radial-gradient(1.5px 1.5px at 97% 14%,#fff 60%,transparent),var(--deep);color:#fff;position:relative;overflow:hidden}
@@ -69,7 +83,7 @@ section{padding-block:72px}
 .tile b{display:block;font-size:clamp(44px,12vw,64px);line-height:.95;font-weight:800;letter-spacing:-.03em;color:#fff}
 .tile b.g{color:var(--gold)} .tile b.y{color:var(--sun)} .tile b.w{font-size:clamp(30px,8vw,40px);line-height:1.05}
 .tile span{display:block;margin-top:10px;font-size:14px;line-height:1.4;color:var(--mist)}
-.tile.wide{grid-column:1/3}
+.tile.wide{grid-column:1/3} .tile.full{grid-column:1/-1}
 
 /* Photo stories */
 .story .photos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:26px}
@@ -209,6 +223,7 @@ section{padding-block:72px}
 <body>
 
 <header class="cover">
+  <svg class="poin-c" style="" width="230" height="230" viewBox="0 0 300 300" aria-hidden="true"><defs><linearGradient id="pr1" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8E0F22"/><stop offset="1" stop-color="#C21E33"/></linearGradient><linearGradient id="pr2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#B3172C"/><stop offset="1" stop-color="#E23A4C"/></linearGradient></defs><g transform="translate(150,150) rotate(-18)"><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(36) scale(1.25)" fill="#1E5B45"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(108) scale(1.25)" fill="#1E5B45"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(180) scale(1.25)" fill="#1E5B45"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(252) scale(1.25)" fill="#1E5B45"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(324) scale(1.25)" fill="#1E5B45"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(0) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(60) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(120) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(180) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(240) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(300) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(30) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(30)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(90) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(90)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(150) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(150)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(210) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(210)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(270) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(270)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(330) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(330)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><circle cx="9.0" cy="0.0" r="5" fill="#E8C64A"/><circle cx="5.6" cy="7.0" r="5" fill="#E8C64A"/><circle cx="-2.0" cy="8.8" r="5" fill="#E8C64A"/><circle cx="-8.1" cy="3.9" r="5" fill="#E8C64A"/><circle cx="-8.1" cy="-3.9" r="5" fill="#E8C64A"/><circle cx="-2.0" cy="-8.8" r="5" fill="#E8C64A"/><circle cx="5.6" cy="-7.0" r="5" fill="#E8C64A"/><circle r="5" fill="#9AB54A"/></g></svg>
   <div class="wrap">
     <div class="bar"><div class="brand"><svg class="logo" viewBox="0 0 987 347" role="img" aria-label="Juno" xmlns="http://www.w3.org/2000/svg"><path d="M439.12 94.5703C455.619 94.5704 468.994 107.945 468.994 124.444V234.539H468.993C468.971 250.783 465.428 266.829 458.604 281.566C451.76 296.35 441.781 309.462 429.362 319.99C416.944 330.519 402.384 338.21 386.695 342.53C371.007 346.851 354.566 347.695 338.519 345.006C322.471 342.316 307.201 336.157 293.771 326.957C280.342 317.757 269.076 305.736 260.757 291.732C252.438 277.729 247.266 262.077 245.601 245.868C245.209 242.06 244.877 238.274 245.021 234.539H244.983V124.444C244.983 107.945 258.358 94.5705 274.857 94.5703C291.357 94.5703 304.732 107.945 304.732 124.444V234.539H304.248C304.648 236.266 304.933 238.012 305.11 239.736C305.886 247.287 308.295 254.577 312.17 261.101C316.045 267.624 321.293 273.223 327.549 277.509C333.804 281.794 340.917 284.663 348.393 285.916C355.868 287.169 363.526 286.775 370.834 284.763C378.142 282.75 384.924 279.167 390.709 274.263C396.494 269.358 401.142 263.25 404.33 256.364C407.518 249.478 409.17 241.979 409.17 234.389H409.246V124.444C409.246 107.945 422.621 94.5703 439.12 94.5703Z" fill="#EFF3FA"/><path d="M194.011 94.5703C210.537 94.5703 223.935 107.968 223.936 124.494L223.935 234.539C223.913 250.783 220.363 266.829 213.528 281.566C206.673 296.35 196.677 309.462 184.237 319.99C171.798 330.518 157.214 338.21 141.499 342.53C125.784 346.851 109.316 347.695 93.2412 345.006C77.1665 342.316 61.8708 336.157 48.4189 326.957C34.9672 317.757 23.6817 305.736 15.3486 291.732C7.14589 277.947 0.802155 261.158 0.0322266 244.934L0 244.161V243.266C0 226.739 13.398 213.341 29.9248 213.341C45.0502 213.341 57.5519 224.563 59.5635 239.136C59.6408 239.318 59.7124 239.517 59.7764 239.736C60.5534 247.287 62.967 254.577 66.8486 261.101C70.7303 267.624 75.9869 273.223 82.2529 277.509C88.519 281.794 95.644 284.663 103.132 285.916C110.62 287.169 118.291 286.775 125.611 284.763C132.931 282.75 139.725 279.167 145.52 274.263C151.314 269.358 155.97 263.25 159.163 256.364C162.356 249.478 164.011 241.979 164.011 234.389H164.087V124.494C164.087 107.968 177.484 94.5705 194.011 94.5703Z" fill="#EFF3FA"/><rect x="157.108" width="71.8758" height="71.8758" rx="35.9379" fill="#C9C490"/><path d="M572.341 98.584C588.029 94.2637 604.47 93.4189 620.518 96.1084C636.565 98.7979 651.835 104.957 665.265 114.157C678.694 123.357 689.96 135.378 698.279 149.382C706.598 163.386 711.77 179.038 713.436 195.247C713.827 199.055 714.159 202.84 714.016 206.575H714.053V316.671C714.052 333.17 700.678 346.545 684.179 346.545C667.68 346.545 654.305 333.169 654.305 316.67V206.575H654.788C654.389 204.848 654.103 203.104 653.926 201.379C653.15 193.828 650.741 186.538 646.866 180.015C642.991 173.491 637.743 167.892 631.487 163.606C625.232 159.321 618.119 156.452 610.644 155.199C603.168 153.946 595.51 154.339 588.202 156.352C580.894 158.364 574.112 161.947 568.327 166.852C562.542 171.756 557.894 177.864 554.706 184.75C551.518 191.636 549.866 199.135 549.866 206.726H549.791V316.671C549.791 333.17 536.415 346.545 519.916 346.545C503.417 346.545 490.042 333.169 490.042 316.67V206.575H490.043C490.065 190.332 493.609 174.286 500.432 159.549C507.276 144.766 517.255 131.653 529.674 121.125C542.092 110.597 556.652 102.904 572.341 98.584Z" fill="#EFF3FA"/><path d="M987 220.558C987 290.138 930.593 346.545 861.013 346.545C791.432 346.545 735.025 290.138 735.025 220.558C735.025 150.977 791.432 94.5703 861.013 94.5703C930.593 94.5703 987 150.977 987 220.558ZM793.355 220.558C793.355 257.924 823.647 288.215 861.013 288.215C898.379 288.215 928.67 257.924 928.67 220.558C928.67 183.191 898.379 152.9 861.013 152.9C823.647 152.9 793.355 183.191 793.355 220.558Z" fill="#EFF3FA"/></svg><span>PULSE</span></div><div class="kick">Holiday edition</div></div>
     <h1>2026,<br><em>unwrapped.</em></h1>
@@ -218,6 +233,7 @@ section{padding-block:72px}
       <img src="img/derby-table-tennis.jpg" alt="Table tennis on the Juno Beacon rooftop">
       <img src="img/birthday-cake.jpg" alt="A birthday cake for our celebrants">
       <img class="d" src="img/rooftop-tales.jpg" alt="Name That Tune at Rooftop Tales">
+      <svg class="poin" style="" width="150" height="150" viewBox="0 0 300 300" aria-hidden="true"><defs><linearGradient id="pr1" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8E0F22"/><stop offset="1" stop-color="#C21E33"/></linearGradient><linearGradient id="pr2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#B3172C"/><stop offset="1" stop-color="#E23A4C"/></linearGradient></defs><g transform="translate(150,150) rotate(8)"><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(36) scale(1.25)" fill="#1E5B45"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(108) scale(1.25)" fill="#1E5B45"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(180) scale(1.25)" fill="#1E5B45"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(252) scale(1.25)" fill="#1E5B45"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(324) scale(1.25)" fill="#1E5B45"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(0) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(60) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(120) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(180) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(240) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(300) scale(1.05)" fill="url(#pr1)"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(30) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(30)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(90) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(90)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(150) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(150)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(210) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(210)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(270) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(270)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><path d="M0,0 C20,-34 18,-86 0,-118 C-18,-86 -20,-34 0,0 Z" transform="rotate(330) scale(.72)" fill="url(#pr2)"/><path d="M0,-8 L0,-74" transform="rotate(330)" stroke="#7A0E1F" stroke-opacity=".45" stroke-width="1.6"/><circle cx="9.0" cy="0.0" r="5" fill="#E8C64A"/><circle cx="5.6" cy="7.0" r="5" fill="#E8C64A"/><circle cx="-2.0" cy="8.8" r="5" fill="#E8C64A"/><circle cx="-8.1" cy="3.9" r="5" fill="#E8C64A"/><circle cx="-8.1" cy="-3.9" r="5" fill="#E8C64A"/><circle cx="-2.0" cy="-8.8" r="5" fill="#E8C64A"/><circle cx="5.6" cy="-7.0" r="5" fill="#E8C64A"/><circle r="5" fill="#9AB54A"/></g></svg>
       <svg class="bow" viewBox="0 0 104 70" aria-hidden="true"><defs><linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#B9B37A"/><stop offset=".5" stop-color="#EDE8BE"/><stop offset="1" stop-color="#B9B37A"/></linearGradient></defs>
         <path d="M52 34 C30 4 4 8 8 30 C11 46 34 44 52 34Z" fill="url(#rb)"/><path d="M52 34 C74 4 100 8 96 30 C93 46 70 44 52 34Z" fill="url(#rb)"/>
         <path d="M48 36 L36 68 L46 62 L50 70 L54 40Z" fill="#B9B37A"/><path d="M56 36 L68 68 L58 62 L54 70 L50 40Z" fill="#CFC995"/><circle cx="52" cy="35" r="9" fill="#E6E1B4"/></svg>
@@ -233,6 +249,10 @@ section{padding-block:72px}
     <p>This year we turned five. We gave our homes new names, filled the lounges and the rooftop, and met a lot of new neighbours along the way.</p>
     <p>It was also a year that asked more of you. Rent went up after this year's review, and so many of you stayed, still believing in what Juno is becoming. We don't take that lightly.</p>
     <p>Thank you for every RSVP, every vote, every cheer and every slice of cake.</p>
+    <div class="amb">
+      <img src="img/ca.jpg" alt="Chidi Austin, Juno's first Community Ambassador">
+      <div class="t"><span class="kick">A first for Juno</span><h3>Our first-ever Community Ambassador</h3><p>This was also the year Juno welcomed its first Community Ambassador, Chidi Austin. Since October, C.A. has been behind the calendar, the Derby, Juno at Five and the moments in between. Got an idea, a talent to share or a Juno Connect you'd love to host? C.A. is one message away.</p><p class="cred">Photo: Kaybee Certified</p></div>
+    </div>
   </div>
 </section>
 
@@ -247,8 +267,9 @@ section{padding-block:72px}
       <div class="tile"><b>34</b><span>member votes chose those names</span></div>
       <div class="tile"><b>80</b><span>people, give or take, at Derby Day</span></div>
       <div class="tile"><b class="g">53</b><span>medals for the players who represented their houses</span></div>
-      <div class="tile wide"><b class="g">4</b><span>town halls across both houses, including the rent renewal conversation</span></div>
-      <div class="tile wide"><b class="w y">Solar power</b><span>panels installed for steadier power</span></div>
+      <div class="tile"><b class="g">4</b><span>town halls across both houses, including the rent renewal conversation</span></div>
+      <div class="tile"><b>1</b><span>first-ever Juno Community Ambassador</span></div>
+      <div class="tile wide full"><b class="w y">Solar power</b><span>New solar panels now help keep the power steady</span></div>
     </div>
   </div>
 </section>
@@ -314,35 +335,14 @@ section{padding-block:72px}
     <h2>Candles <em>and new keys.</em></h2>
     <div class="cards">
       <div class="card cake"><span class="kick">Happy birthday</span><h3>Our December celebrants</h3><p>Another year around the sun, and part of it spent here with us.</p><p class="hn">Juno Beacon</p><div class="names"><span>Femi</span><span>Zulaikha</span><span>Sandra</span><span>Kofo</span></div><p class="hn">Juno Atlas</p><div class="names"><span>Oluwakayode</span><span>Enoch</span><span>Chibigo</span><span>Kemi</span></div></div>
-      <div class="card"><span class="kick">Welcome home</span><h3>Our newest members</h3><p>New faces, new stories. Say hello when you see them in the lounge.</p><div class="names"><span>Ayomide</span><span>Rachel</span><span>David</span><span>Adeola</span></div></div>
+      <div class="card"><span class="kick">Welcome home</span><h3>Our newest members</h3><p>New faces, new stories. Say hello when you see them around Juno Beacon.</p><div class="names"><span>Ayomide</span><span>Rachel</span><span>David</span><span>Adeola</span></div></div>
     </div>
-  </div>
-</section>
-
-<section class="jan">
-  <div class="wrap">
-    <span class="tag">No. 07 &middot; Up next</span>
-    <h2>2027, <em>every month.</em></h2>
-    <p class="lead">Fewer events, better ones. From January, every month brings three things.</p>
-    <div class="trio">
-      <div><b>01</b><h4>One Juno Connect</h4><p>A real conversation with someone worth listening to.</p></div>
-      <div><b>02</b><h4>One workout</h4><p>Pilates, a run club or kickboxing. Bring your trainers.</p></div>
-      <div><b>03</b><h4>One celebration</h4><p>Birthdays, new members and every good reason to gather.</p></div>
-    </div>
-    <h3 class="soon" style="color:var(--gold)">First up in January</h3>
-    <div style="margin-top:20px">
-      <div class="ev"><div class="dt"><i>FRI</i><b>1</b></div><div><h4>New Year's Day brunch</h4><p>Juno Beacon, for members in town</p></div></div>
-      <div class="ev"><div class="dt"><i>SAT</i><b>2</b></div><div><h4>New Year reset run</h4><p>An easy group run from Juno Beacon</p></div></div>
-      <div class="ev"><div class="dt"><i>WED</i><b>6</b></div><div><h4>Juno Connect: Tech and AI with Michael</h4><p>Juno Beacon, 8pm. At Juno Atlas on Friday 8 January</p></div></div>
-      <div class="ev"><div class="dt"><i>JAN</i><b>&middot;</b></div><div><h4>Pilates on the rooftop</h4><p>Open to every Juno member. Date coming soon</p></div></div>
-    </div>
-    <div class="btns"><a class="btn gold" href="https://life.juno.africa">See the full calendar</a></div>
   </div>
 </section>
 
 <section class="care">
   <div class="wrap">
-    <span class="tag">No. 08 &middot; Behind the scenes</span>
+    <span class="tag">No. 07 &middot; Behind the scenes</span>
     <h2>Keeping home <em>running.</em></h2>
     <p class="lead">The work you don't always see, so the water runs clean, the power stays on and the air stays cool.</p>
     <div class="mini">
@@ -360,6 +360,27 @@ section{padding-block:72px}
       <div><i>January 2027</i><p>Fire alarm servicing.</p></div>
       <div><i>February 2027</i><p>Fumigation, fire extinguisher checks and washing machine servicing.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="jan">
+  <div class="wrap">
+    <span class="tag">No. 08 &middot; Up next</span>
+    <h2>2027, <em>every month.</em></h2>
+    <p class="lead">Fewer events, better ones. From January, every month brings three things.</p>
+    <div class="trio">
+      <div><b>01</b><h4>One Juno Connect</h4><p>A real conversation with someone worth listening to.</p></div>
+      <div><b>02</b><h4>One workout</h4><p>Pilates, a run club or kickboxing. Bring your trainers.</p></div>
+      <div><b>03</b><h4>One celebration</h4><p>Birthdays, new members and every good reason to gather.</p></div>
+    </div>
+    <h3 class="soon" style="color:var(--gold)">First up in January</h3>
+    <div style="margin-top:20px">
+      <div class="ev"><div class="dt"><i>FRI</i><b>1</b></div><div><h4>New Year's Day brunch</h4><p>Juno Beacon, for members in town</p></div></div>
+      <div class="ev"><div class="dt"><i>SAT</i><b>2</b></div><div><h4>New Year reset run</h4><p>An easy group run from Juno Beacon</p></div></div>
+      <div class="ev"><div class="dt"><i>WED</i><b>6</b></div><div><h4>Juno Connect: Tech and AI with Michael</h4><p>Juno Beacon, 8pm. At Juno Atlas on Friday 8 January</p></div></div>
+      <div class="ev"><div class="dt"><i>JAN</i><b>&middot;</b></div><div><h4>Pilates on the rooftop</h4><p>Open to every Juno member. Date coming soon</p></div></div>
+    </div>
+    <div class="btns"><a class="btn gold" href="https://life.juno.africa">See the full calendar</a></div>
   </div>
 </section>
 
@@ -395,8 +416,8 @@ section{padding-block:72px}
     </div>
     <h3 class="soon">Who to call</h3>
     <div class="help">
-      <div class="hb"><h4>Juno Beacon</h4><p><strong>Urgent facility issues</strong><br>Charity: 08050301487<br>Iyanuoye Sunday: 08129253612</p><p><strong>Guests and deliveries</strong><br>Security: <span class="todo">[number]</span></p></div>
-      <div class="ha"><h4>Juno Atlas</h4><p><strong>Urgent facility issues</strong><br>Saheed: 09136814489<br>Musa: 08169671703</p><p><strong>Guests and deliveries</strong><br>Security: <span class="todo">[number]</span></p></div>
+      <div class="hb"><h4>Juno Beacon</h4><p><strong>Urgent facility issues</strong><br>Charity: 08050301487<br>Iyanuoye Sunday: 08129253612</p><p><strong>Guests and deliveries</strong><br>Security: 09015667953</p></div>
+      <div class="ha"><h4>Juno Atlas</h4><p><strong>Urgent facility issues</strong><br>Saheed: 09136814489<br>Musa: 08169671703</p><p><strong>Guests and deliveries</strong><br>Security: 09123222437</p></div>
       <div><h4>Everything else</h4><p>WhatsApp: 07018760124<br>Email: hello@juno.africa</p></div>
     </div>
   </div>
