@@ -41,17 +41,17 @@ section{padding-block:72px}
 .cover h1{font-size:clamp(50px,14.5vw,124px);line-height:.9;font-weight:800;letter-spacing:-.04em;margin:56px 0 18px}
 .cover h1 em{font-style:normal;color:var(--gold)}
 .cover .sub{font-size:20px;font-weight:600;color:var(--mist);max-width:22em}
-.gift{position:relative;margin-top:40px;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:170px 170px 150px;gap:8px}
+.gift{position:relative;margin-top:40px;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:170px 170px 160px;gap:8px}
 .gift img{width:100%;height:100%;object-fit:cover;border-radius:18px}
 .gift .a{grid-row:1/3}
 .gift .d{grid-column:1/3}
-.gift::before,.gift::after{content:"";position:absolute;background:linear-gradient(90deg,#B9B37A,#E6E1B4 50%,#B9B37A);box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:2}
+/* ribbons removed */
 .gift::before{left:57%;top:-14px;bottom:-14px;width:14px}
 .gift::after{top:58%;left:-14px;right:-14px;height:14px;background:linear-gradient(180deg,#B9B37A,#E6E1B4 50%,#B9B37A)}
 .bow{position:absolute;left:57%;top:58%;width:104px;height:70px;transform:translate(-45px,-28px);z-index:3;filter:drop-shadow(0 8px 14px rgba(0,0,0,.3))}
 @media (min-width:640px){.gift{grid-template-rows:230px 230px 200px}}
 .cover{position:relative}
-.poin{position:absolute;left:57%;top:58%;transform:translate(-36%,-30%);z-index:5;filter:drop-shadow(0 10px 18px rgba(0,0,0,.35))}
+.poin{position:absolute;right:-26px;top:-44px;z-index:5;transform:rotate(12deg);filter:drop-shadow(0 10px 18px rgba(0,0,0,.35))}
 .poin-c{position:absolute;right:-18px;bottom:8px;opacity:.95;filter:drop-shadow(0 10px 20px rgba(0,0,0,.3))}
 .cover .wrap{position:relative;z-index:1}
 .gift .bow{z-index:4}
@@ -103,7 +103,7 @@ section{padding-block:72px}
 .houses{background:var(--navy);color:#fff}
 .houses .tag{color:var(--gold)} .houses h2 em{color:var(--gold)} .houses .lead{color:var(--mist)}
 .house{margin-top:26px;border-radius:22px;overflow:hidden;background:rgba(255,255,255,.06)}
-.house img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.house img{width:100%;aspect-ratio:5/3;object-fit:cover}
 .house .t{padding:18px 20px 22px}
 .house h3{font-size:30px;font-weight:800;letter-spacing:-.02em}
 .house .m{font-style:italic;font-weight:600;font-size:18px;margin-top:2px}
@@ -167,6 +167,9 @@ section{padding-block:72px}
 .when div{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:start;background:var(--navy);color:#fff;border-radius:16px;padding:14px 16px}
 .when i{font-style:normal;font-weight:800;color:var(--gold);font-size:14px;line-height:1.4}
 .when p{font-size:15px;line-height:1.45;color:#E4EAF6}
+.next{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.next span{background:var(--sun);color:var(--navy);border-radius:999px;padding:9px 16px;font-weight:800;font-size:15px}
+.when div{padding:12px 16px}
 .hn{margin-top:16px;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--navy)}
 .hn + .names{margin-top:8px}
 
@@ -228,13 +231,10 @@ section{padding-block:72px}
     <p class="sub">Two houses. One year. One Juno. Here is the year, mostly in pictures.</p>
     <div class="gift" aria-label="Moments from 2026 at Juno">
       <img class="a" src="img/five-portrait-1.jpg" alt="A member at Juno at Five">
-      <img src="img/derby-table-tennis.jpg" alt="Table tennis on the Juno Beacon rooftop">
-      <img src="img/birthday-cake.jpg" alt="A birthday cake for our celebrants">
-      <img class="d" src="img/rooftop-tales.jpg" alt="Name That Tune at Rooftop Tales">
-      <svg class="poin" style="" width="176" height="147" viewBox="0 0 220 184" aria-hidden="true"><defs><linearGradient id="hl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F7A54"/><stop offset="1" stop-color="#144A33"/></linearGradient><radialGradient id="hb" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#FF5A5A"/><stop offset="1" stop-color="#A3101F"/></radialGradient></defs><g transform="translate(110,92)"><g transform="rotate(-150) scale(1.0)"><path d="M0,0 Q9,-13 20,-7 Q24,-21 37,-15 Q43,-29 56,-21 Q66,-33 79,-19 Q92,-11 98,0 Q92,11 79,19 Q66,33 56,21 Q43,29 37,15 Q24,21 20,7 Q9,13 0,0 Z" fill="url(#hl)"/><path d="M4,0 L92,0" stroke="#0E3B2A" stroke-width="2" stroke-linecap="round" opacity=".6"/></g><g transform="rotate(-30) scale(1.0)"><path d="M0,0 Q9,-13 20,-7 Q24,-21 37,-15 Q43,-29 56,-21 Q66,-33 79,-19 Q92,-11 98,0 Q92,11 79,19 Q66,33 56,21 Q43,29 37,15 Q24,21 20,7 Q9,13 0,0 Z" fill="url(#hl)"/><path d="M4,0 L92,0" stroke="#0E3B2A" stroke-width="2" stroke-linecap="round" opacity=".6"/></g><g transform="rotate(95) scale(0.82)"><path d="M0,0 Q9,-13 20,-7 Q24,-21 37,-15 Q43,-29 56,-21 Q66,-33 79,-19 Q92,-11 98,0 Q92,11 79,19 Q66,33 56,21 Q43,29 37,15 Q24,21 20,7 Q9,13 0,0 Z" fill="url(#hl)"/><path d="M4,0 L92,0" stroke="#0E3B2A" stroke-width="2" stroke-linecap="round" opacity=".6"/></g><circle cx="-7" cy="-4" r="10" fill="url(#hb)"/><circle cx="-10" cy="-7" r="3" fill="#fff" opacity=".55"/><circle cx="8" cy="-6" r="10" fill="url(#hb)"/><circle cx="5" cy="-9" r="3" fill="#fff" opacity=".55"/><circle cx="1" cy="8" r="10" fill="url(#hb)"/><circle cx="-2" cy="5" r="3" fill="#fff" opacity=".55"/></g></svg>
-      <svg class="bow" viewBox="0 0 104 70" aria-hidden="true"><defs><linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#B9B37A"/><stop offset=".5" stop-color="#EDE8BE"/><stop offset="1" stop-color="#B9B37A"/></linearGradient></defs>
-        <path d="M52 34 C30 4 4 8 8 30 C11 46 34 44 52 34Z" fill="url(#rb)"/><path d="M52 34 C74 4 100 8 96 30 C93 46 70 44 52 34Z" fill="url(#rb)"/>
-        <path d="M48 36 L36 68 L46 62 L50 70 L54 40Z" fill="#B9B37A"/><path d="M56 36 L68 68 L58 62 L54 70 L50 40Z" fill="#CFC995"/><circle cx="52" cy="35" r="9" fill="#E6E1B4"/></svg>
+      <img src="img/derby-table-tennis.jpg" alt="Table tennis at Juno Beacon">
+      <img src="img/birthdays.jpg" alt="Members celebrating together">
+      <img src="img/sign-beacon.jpg" alt="The new Juno Beacon sign"><img src="img/sign-atlas.jpg" alt="The new Juno Atlas sign">
+      <svg class="poin" style="" width="150" height="125" viewBox="0 0 220 184" aria-hidden="true"><defs><linearGradient id="hl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F7A54"/><stop offset="1" stop-color="#144A33"/></linearGradient><radialGradient id="hb" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#FF5A5A"/><stop offset="1" stop-color="#A3101F"/></radialGradient></defs><g transform="translate(110,92)"><g transform="rotate(-150) scale(1.0)"><path d="M0,0 Q9,-13 20,-7 Q24,-21 37,-15 Q43,-29 56,-21 Q66,-33 79,-19 Q92,-11 98,0 Q92,11 79,19 Q66,33 56,21 Q43,29 37,15 Q24,21 20,7 Q9,13 0,0 Z" fill="url(#hl)"/><path d="M4,0 L92,0" stroke="#0E3B2A" stroke-width="2" stroke-linecap="round" opacity=".6"/></g><g transform="rotate(-30) scale(1.0)"><path d="M0,0 Q9,-13 20,-7 Q24,-21 37,-15 Q43,-29 56,-21 Q66,-33 79,-19 Q92,-11 98,0 Q92,11 79,19 Q66,33 56,21 Q43,29 37,15 Q24,21 20,7 Q9,13 0,0 Z" fill="url(#hl)"/><path d="M4,0 L92,0" stroke="#0E3B2A" stroke-width="2" stroke-linecap="round" opacity=".6"/></g><g transform="rotate(95) scale(0.82)"><path d="M0,0 Q9,-13 20,-7 Q24,-21 37,-15 Q43,-29 56,-21 Q66,-33 79,-19 Q92,-11 98,0 Q92,11 79,19 Q66,33 56,21 Q43,29 37,15 Q24,21 20,7 Q9,13 0,0 Z" fill="url(#hl)"/><path d="M4,0 L92,0" stroke="#0E3B2A" stroke-width="2" stroke-linecap="round" opacity=".6"/></g><circle cx="-7" cy="-4" r="10" fill="url(#hb)"/><circle cx="-10" cy="-7" r="3" fill="#fff" opacity=".55"/><circle cx="8" cy="-6" r="10" fill="url(#hb)"/><circle cx="5" cy="-9" r="3" fill="#fff" opacity=".55"/><circle cx="1" cy="8" r="10" fill="url(#hb)"/><circle cx="-2" cy="5" r="3" fill="#fff" opacity=".55"/></g></svg>
     </div>
     <p class="scroll">Scroll to unwrap &darr;</p>
   </div>
@@ -244,12 +244,12 @@ section{padding-block:72px}
   <div class="wrap">
     <span class="tag">A note before we begin</span>
     <p>Dear Juno family,</p>
-    <p>This year we turned five. We gave our homes new names, filled the lounges and the rooftop, and met a lot of new neighbours along the way.</p>
-    <p>It was also a year that asked more of you. Rent went up after this year's review, and so many of you stayed, still believing in what Juno is becoming. We don't take that lightly.</p>
-    <p>Thank you for every RSVP, every vote, every cheer and every slice of cake.</p>
+    <p>This year we turned five, gave our homes new names and welcomed a lot of new neighbours along the way.</p>
+    <p>It was also a year that asked more of you, yet so many of you stayed, still believing in what Juno gives and what it is becoming.</p>
+    <p>Thank you for every level of engagement this year: every RSVP, every vote, every cheer and every slice of cake.</p>
     <div class="amb">
       <img src="img/ca-avatar.jpg" alt="Chidi Austin">
-      <div class="t"><span class="kick">Your ideas welcome</span><h3>Got an idea for 2027?</h3><p>This year Juno welcomed its first Community Ambassador, Chidi Austin (C.A.), to help bring both houses together. Have an event idea, a skill you'd love to share or a Juno Connect you'd like to host? Send it his way. The best of 2027 will come from you.</p></div>
+      <div class="t"><span class="kick">Juno grows with you</span><h3>Got an idea for 2027?</h3><p>This year Juno welcomed its first Community Ambassador, Chidi Austin (C.A.), to help bring both houses together. Have an event idea, a skill you'd love to share or a Juno Connect you'd like to host? Send it his way. The best of 2027 will come from you.</p></div>
     </div>
   </div>
 </section>
@@ -259,13 +259,11 @@ section{padding-block:72px}
     <span class="tag">No. 01 &middot; The year in numbers</span>
     <h2>2026 <em>in numbers.</em></h2>
     <div class="grid">
-      <div class="tile"><b class="g">5</b><span>years of Juno, celebrated on one rooftop</span></div>
-      <div class="tile hi"><b>92</b><span>members and guests said yes to Juno at Five</span></div>
+      <div class="tile"><b class="g">5</b><span>years of Juno, celebrated together</span></div>
+      <div class="tile hi"><b>2</b><span>main events: Juno at Five and the Juno Derby</span></div>
       <div class="tile"><b class="y">2</b><span>new house names, Juno Beacon and Juno Atlas</span></div>
-      <div class="tile"><b>34</b><span>member votes chose those names</span></div>
-      <div class="tile"><b>80</b><span>people, give or take, at Derby Day</span></div>
-      <div class="tile"><b class="g">53</b><span>medals for the players who represented their houses</span></div>
-      <div class="tile wide"><b class="g">4</b><span>town halls across both houses, including the rent renewal conversation</span></div>
+      <div class="tile"><b>1</b><span>first Juno Community Ambassador</span></div>
+      <div class="tile wide"><b class="g">4</b><span>town halls across both houses</span></div>
       <div class="tile wide full"><b class="w y">Solar power</b><span>New solar panels now help keep the power steady</span></div>
     </div>
   </div>
@@ -275,7 +273,7 @@ section{padding-block:72px}
   <div class="wrap">
     <span class="tag">No. 02 &middot; The celebration</span>
     <h2>Juno <em>at Five.</em></h2>
-    <p class="lead">On 6 November, both houses met on one rooftop: the Juno Awards, the Ultimate Raffle, music, dinner and a night we're still talking about.</p>
+    <p class="lead">On 6 November, both houses came together to celebrate: the Juno Awards, the Ultimate Raffle, music, dinner and a night we're still talking about.</p>
     <div class="photos">
       <img src="img/five-speaker.jpg" alt="A member speaking on stage at Juno at Five" loading="lazy">
       <img src="img/five-peace.jpg" alt="A member smiling at Juno at Five" loading="lazy">
@@ -288,7 +286,7 @@ section{padding-block:72px}
 <section class="story derby">
   <div class="wrap">
     <span class="tag">No. 03 &middot; The rivalry</span>
-    <h2>Juno Beacon <em>won the Derby.</em></h2>
+    <h2>Juno Beacon <em>won the 2026 Derby.</em></h2>
     <p class="lead">From the first table tennis serve on 14 November to the final whistle at ISL, UNILAG, on 21 November, both houses showed up for each other.</p>
     <a class="play" href="https://drive.google.com/file/d/16_yOL-caTugUufzHezTBLbfm0TJt19o5/view" target="_blank" rel="noopener"><img src="img/derby-highlights.jpg" alt="Watch the Derby highlights" loading="lazy"></a>
     <div class="score"><div class="h"><b style="color:var(--sun)">BEACON</b></div><div class="n">3</div><div class="vs">&ndash;</div><div class="n">1</div><div class="h"><b style="color:#9DB3FF">ATLAS</b></div></div>
@@ -303,24 +301,24 @@ section{padding-block:72px}
     <h2>You voted. <em>The signs went up.</em></h2>
     <p class="lead">Two homes, two new names, unveiled on Derby Day.</p>
     <div class="pair">
-      <div class="house b"><img src="img/house-beacon.jpg" alt="Members under the Juno Beacon sign" loading="lazy"><div class="t"><h3>Juno Beacon</h3><p class="m">Live bright, dream bigger.</p><p class="d">Karimu Ikotun, Sabo &middot; Est. 2024</p></div></div>
-      <div class="house a"><img src="img/house-atlas.jpg" alt="Members under the Juno Atlas sign" loading="lazy"><div class="t"><h3>Juno Atlas</h3><p class="m">The world is yours.</p><p class="d">Emily Akinola, Akoka &middot; Est. 2021</p></div></div>
+      <div class="house b"><img src="img/flag-beacon.jpg" alt="The Juno Beacon flag" loading="lazy"><div class="t"><h3>Juno Beacon</h3><p class="m">Live bright, dream bigger.</p><p class="d">Karimu Ikotun, Sabo &middot; Est. 2024</p></div></div>
+      <div class="house a"><img src="img/flag-atlas.jpg" alt="The Juno Atlas flag" loading="lazy"><div class="t"><h3>Juno Atlas</h3><p class="m">The world is yours.</p><p class="d">Emily Akinola, Akoka &middot; Est. 2021</p></div></div>
     </div>
   </div>
 </section>
 
 <section class="between">
   <div class="wrap">
-    <span class="tag">No. 05 &middot; The in-between</span>
+    <span class="tag">No. 05 &middot; Everyday Juno</span>
     <h2>The moments <em>in between.</em></h2>
-    <p class="lead">Not every good night needs a stage.</p>
+    <p class="lead">Not every great moment needs a stage.</p>
     <div class="hang"><svg class="garland" viewBox="0 0 680 70" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 8 Q170 64 340 30 T690 12" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5"/><circle cx="40" cy="29" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="40" cy="29" r="4.5" fill="#FFF1C2"/><circle cx="90" cy="40" r="9" fill="#C9C490" opacity=".28"/><circle cx="90" cy="40" r="4.5" fill="#C9C490"/><circle cx="140" cy="46" r="9" fill="#FFB347" opacity=".28"/><circle cx="140" cy="46" r="4.5" fill="#FFB347"/><circle cx="190" cy="50" r="9" fill="#F6C445" opacity=".28"/><circle cx="190" cy="50" r="4.5" fill="#F6C445"/><circle cx="240" cy="49" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="240" cy="49" r="4.5" fill="#FFF1C2"/><circle cx="290" cy="45" r="9" fill="#C9C490" opacity=".28"/><circle cx="290" cy="45" r="4.5" fill="#C9C490"/><circle cx="340" cy="37" r="9" fill="#FFB347" opacity=".28"/><circle cx="340" cy="37" r="4.5" fill="#FFB347"/><circle cx="390" cy="28" r="9" fill="#F6C445" opacity=".28"/><circle cx="390" cy="28" r="4.5" fill="#F6C445"/><circle cx="440" cy="22" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="440" cy="22" r="4.5" fill="#FFF1C2"/><circle cx="490" cy="17" r="9" fill="#C9C490" opacity=".28"/><circle cx="490" cy="17" r="4.5" fill="#C9C490"/><circle cx="540" cy="14" r="9" fill="#FFB347" opacity=".28"/><circle cx="540" cy="14" r="4.5" fill="#FFB347"/><circle cx="590" cy="14" r="9" fill="#F6C445" opacity=".28"/><circle cx="590" cy="14" r="4.5" fill="#F6C445"/><circle cx="640" cy="15" r="9" fill="#FFF1C2" opacity=".28"/><circle cx="640" cy="15" r="4.5" fill="#FFF1C2"/></svg>
       <div class="pols">
-        <figure class="pol"><img src="img/connect-rooftop.jpg" alt="Juno Connect on the rooftop" loading="lazy"><figcaption>Juno Connect on the rooftop</figcaption></figure>
+        <figure class="pol"><img src="img/connect-rooftop.jpg" alt="Members at a Juno Connect session" loading="lazy"><figcaption>Juno Connect conversations</figcaption></figure>
         <figure class="pol"><img src="img/workout.jpg" alt="A workout with a trainer" loading="lazy"><figcaption>Workouts that left us sore</figcaption></figure>
         <figure class="pol"><img src="img/atlas-game-night.jpg" alt="Game night at Juno Atlas" loading="lazy"><figcaption>Game nights at Juno Atlas</figcaption></figure>
-        <figure class="pol"><img src="img/townhall.jpg" alt="Members at a town hall" loading="lazy"><figcaption>Four town halls, your voice in the room</figcaption></figure>
-        <figure class="pol wide"><img src="img/birthdays.jpg" alt="Members celebrating birthdays with cake" loading="lazy"><figcaption>Birthdays, every single month</figcaption></figure>
+        <figure class="pol"><img src="img/birthday-cake.jpg" alt="A cake for our birthday celebrants" loading="lazy"><figcaption>Birthdays, every single month</figcaption></figure>
+        <figure class="pol wide"><img src="img/birthday-night.jpg" alt="Members singing for the birthday celebrants" loading="lazy"><figcaption>One song, one cake, one family</figcaption></figure>
       </div>
     </div>
   </div>
@@ -341,22 +339,20 @@ section{padding-block:72px}
   <div class="wrap">
     <span class="tag">No. 07 &middot; Behind the scenes</span>
     <h2>Keeping home <em>running.</em></h2>
-    <p class="lead">The work you don't always see, so the water runs clean, the power stays on and the air stays cool.</p>
-    <div class="mini">
-      <div><b>3</b><span>fumigations</span></div>
-      <div><b>3</b><span>water tank washes</span></div>
-      <div><b>3</b><span>generator radiator flushes</span></div>
-      <div><b>3</b><span>washing machine services</span></div>
-      <div><b>2</b><span>AC services</span></div>
-      <div><b>2</b><span>fire extinguisher checks</span></div>
-    </div>
-    <h3 class="soon">Coming up</h3>
+    <p class="lead">Facility maintenance runs all year in both houses, so the water runs clean, the power stays on and the air stays cool.</p>
+    <h3 class="soon">Facility maintenance</h3>
     <div class="when">
-      <div><i>December</i><p>AC servicing, water tank washing, generator radiator flushing, bio-digester treatment, back fence clearing, external painting and room inspections. Fans and extractors were cleaned on 14 December.</p></div>
-      <div><i>Every month</i><p>Generator washing on the 1st.</p></div>
-      <div><i>January 2027</i><p>Fire alarm servicing.</p></div>
-      <div><i>February 2027</i><p>Fumigation, fire extinguisher checks and washing machine servicing.</p></div>
+      <div><i>Quarterly</i><p>Fumigation and grass clearing</p></div>
+      <div><i>Every 2&ndash;3 months</i><p>Water tank cleaning</p></div>
+      <div><i>Quarterly</i><p>Generator servicing</p></div>
+      <div><i>Quarterly</i><p>Air-conditioner servicing</p></div>
+      <div><i>Twice a year</i><p>Fire drill exercise</p></div>
+      <div><i>Every 6 months</i><p>Fire extinguisher servicing</p></div>
+      <div><i>Monthly</i><p>Fridge and freezer cleaning</p></div>
+      <div><i>Quarterly</i><p>Room inspection</p></div>
     </div>
+    <h3 class="soon">Coming up in December</h3>
+    <div class="next"><span>Room inspection</span><span>Fumigation</span></div>
   </div>
 </section>
 
@@ -364,7 +360,7 @@ section{padding-block:72px}
   <div class="wrap">
     <span class="tag">No. 08 &middot; Up next</span>
     <h2>2027, <em>every month.</em></h2>
-    <p class="lead">Fewer events, better ones. From January, every month brings three things.</p>
+    <p class="lead">Fewer but better events. From January, every month brings three things.</p>
     <div class="trio">
       <div><b>01</b><h4>One Juno Connect</h4><p>A real conversation with someone worth listening to.</p></div>
       <div><b>02</b><h4>One workout</h4><p>Pilates, a run club or kickboxing. Bring your trainers.</p></div>
@@ -375,7 +371,7 @@ section{padding-block:72px}
       <div class="ev"><div class="dt"><i>FRI</i><b>1</b></div><div><h4>New Year's Day brunch</h4><p>Juno Beacon, for members in town</p></div></div>
       <div class="ev"><div class="dt"><i>SAT</i><b>2</b></div><div><h4>New Year reset run</h4><p>An easy group run from Juno Beacon</p></div></div>
       <div class="ev"><div class="dt"><i>WED</i><b>6</b></div><div><h4>Juno Connect: Tech and AI with Michael</h4><p>Juno Beacon, 8pm. At Juno Atlas on Friday 8 January</p></div></div>
-      <div class="ev"><div class="dt"><i>JAN</i><b>&middot;</b></div><div><h4>Pilates on the rooftop</h4><p>Open to every Juno member. Date coming soon</p></div></div>
+      <div class="ev"><div class="dt"><i>JAN</i><b>&middot;</b></div><div><h4>Pilates</h4><p>Open to every Juno member. Date coming soon</p></div></div>
     </div>
     <div class="btns"><a class="btn gold" href="https://life.juno.africa">See the full calendar</a></div>
   </div>
@@ -384,8 +380,8 @@ section{padding-block:72px}
 <section class="ig">
   <div class="wrap">
     <span class="tag" style="color:var(--gold)">No. 09 &middot; More to see</span>
-    <h2>November isn't <em style="color:var(--gold)">finished yet.</em></h2>
-    <p class="lead">More photos and videos from our events are dropping on Instagram. Follow, like and share, and tag us in your Juno moments.</p>
+    <h2>The November celebrations <em style="color:var(--gold)">aren't over yet.</em></h2>
+    <p class="lead">More photos and videos from Juno at Five and the Derby are dropping on Instagram. Follow, like and share, and tag us in your Juno moments.</p>
     <div class="btns"><a class="btn gold" href="https://www.instagram.com/juno.living" target="_blank" rel="noopener">Follow @juno.living</a><a class="btn ghost" href="https://drive.google.com/file/d/16_yOL-caTugUufzHezTBLbfm0TJt19o5/view" target="_blank" rel="noopener">Watch the Derby</a></div>
   </div>
 </section>
@@ -393,14 +389,14 @@ section{padding-block:72px}
 <section class="live">
   <div class="wrap">
     <span class="tag">No. 10 &middot; Living well together</span>
-    <h2>A few house <em>reminders.</em></h2>
+    <h2>Our shared living <em>essentials.</em></h2>
     <ol class="rules">
       <li>Juno is a non-smoking home, everywhere and always.</li>
       <li>No Indian hemp, narcotics or banned substances.</li>
       <li>Pay membership fees on or before the due date.</li>
       <li>Moving out? Give two weeks' written notice by email or WhatsApp.</li>
       <li>The main door closes from 12am to 5am. Call security for access.</li>
-      <li>Keep shared chairs and furniture in the shared spaces.</li>
+      <li>Keep furniture and movable items in the shared spaces.</li>
       <li>Waste goes in the bins, never in hallways or on the stairs.</li>
       <li>Follow the bathroom instructions on the doors.</li>
       <li class="new"><span><strong>New:</strong> once your clothes are dry, please take them off the shared lines so others can use them.</span></li>
@@ -413,9 +409,9 @@ section{padding-block:72px}
     </div>
     <h3 class="soon">Who to call</h3>
     <div class="help">
-      <div class="hb"><h4>Juno Beacon</h4><p><strong>Urgent facility issues</strong><br>Charity: 08050301487<br>Iyanuoye Sunday: 08129253612</p><p><strong>Guests and deliveries</strong><br>Security: 09015667953</p></div>
-      <div class="ha"><h4>Juno Atlas</h4><p><strong>Urgent facility issues</strong><br>Saheed: 09136814489<br>Musa: 08169671703</p><p><strong>Guests and deliveries</strong><br>Security: 09123222437</p></div>
-      <div><h4>Everything else</h4><p>WhatsApp: 07018760124<br>Email: hello@juno.africa</p></div>
+      <div class="hb"><h4>Juno Beacon</h4><p><strong>Urgent facility issues</strong><br>08050301487<br>08129253612</p><p><strong>Guests and deliveries</strong><br>Security: 09015667953</p></div>
+      <div class="ha"><h4>Juno Atlas</h4><p><strong>Urgent facility issues</strong><br>09136814489<br>08169671703</p><p><strong>Guests and deliveries</strong><br>Security: 09123222437</p></div>
+      <div><h4>Everything else</h4><p>Phoebe: 09048334926<br>WhatsApp: 07018760124<br>Email: hello@juno.africa</p></div>
     </div>
   </div>
 </section>
